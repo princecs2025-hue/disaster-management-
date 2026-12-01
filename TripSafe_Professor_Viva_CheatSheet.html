@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TripSafe - Professor Presentation & Viva Cheat Sheet</title>
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 12mm 15mm;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    body {
+      background: #ffffff;
+      color: #1e293b;
+      line-height: 1.45;
+      font-size: 13px;
+    }
+    .header {
+      border-bottom: 2px solid #2563eb;
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .title {
+      font-size: 22px;
+      font-weight: 800;
+      color: #1e3a8a;
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      font-size: 12px;
+      color: #64748b;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .badge {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .pitch-box {
+      background: #f8fafc;
+      border-left: 4px solid #2563eb;
+      padding: 10px 12px;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 14px;
+      font-size: 13px;
+      font-style: italic;
+      color: #334155;
+    }
+    .section-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: #0f172a;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 4px;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .feature-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 8px 10px;
+      background: #ffffff;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+    .feature-name {
+      font-weight: 700;
+      font-size: 12.5px;
+      color: #1e40af;
+      margin-bottom: 2px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .feature-desc {
+      font-size: 11.5px;
+      color: #475569;
+      line-height: 1.35;
+    }
+    .feature-why {
+      font-size: 11px;
+      color: #059669;
+      font-weight: 600;
+      margin-top: 3px;
+    }
+    .qa-section {
+      margin-top: 10px;
+      page-break-inside: avoid;
+    }
+    .qa-card {
+      background: #fdfefe;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin-bottom: 8px;
+    }
+    .qa-q {
+      font-weight: 700;
+      color: #b91c1c;
+      font-size: 12px;
+      margin-bottom: 3px;
+    }
+    .qa-a {
+      font-size: 12px;
+      color: #1e293b;
+      line-height: 1.4;
+    }
+    .qa-a strong {
+      color: #047857;
+    }
+    .tech-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 12px;
+      font-size: 11.5px;
+    }
+    .tech-table th, .tech-table td {
+      border: 1px solid #cbd5e1;
+      padding: 5px 8px;
+      text-align: left;
+    }
+    .tech-table th {
+      background: #f1f5f9;
+      color: #334155;
+      font-weight: 700;
+    }
+    .footer {
+      margin-top: 10px;
+      border-top: 1px dashed #cbd5e1;
+      padding-top: 6px;
+      font-size: 10.5px;
+      color: #64748b;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div>
+      <div class="title">TripSafe &mdash; Quick Viva & Presentation Notes</div>
+      <div class="subtitle">Smart Real-Time Disaster & Travel Safety System</div>
+    </div>
+    <div class="badge">Professor Q&amp;A Cheat Sheet</div>
+  </div>
+
+  <div class="pitch-box">
+    <strong>30-Second Elevator Pitch:</strong> "TripSafe is an offline-first disaster safety and navigation app. Unlike regular maps that only track traffic, TripSafe actively detects natural hazards (floods, landslides, wildfires), dynamically reroutes vehicles away from danger zones, and delivers 1-tap SOS rescue alerts even if cellular networks fail."
+  </div>
+
+  <div class="section-title">🚀 Core Features &amp; What They Do</div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-name">🗺️ 1. Live Multi-Hazard Map</div>
+      <div class="feature-desc">Visualizes real-time floods, wildfires, storms, and roadblocks with interactive color-coded risk markers and radius circles.</div>
+      <div class="feature-why">✔ Gives travelers instant situational awareness.</div>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-name">🛡️ 2. Dynamic Safe Routing</div>
+      <div class="feature-desc">Calculates driving routes that automatically bypass active disaster zones instead of leading users into danger.</div>
+      <div class="feature-why">✔ Unlike Google Maps, prioritizes safety over speed.</div>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-name">📊 3. Live Risk Safety Gauge</div>
+      <div class="feature-desc">Calculates a real-time safety score (0–100%) and danger level (Low, Moderate, Critical) based on the user's live GPS radius.</div>
+      <div class="feature-why">✔ Informs users when they approach danger zones.</div>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-name">🆘 4. One-Tap Emergency SOS</div>
+      <div class="feature-desc">Broadcasts live GPS coordinates, timestamp, and device battery level via WebSockets with instant WhatsApp &amp; SMS fallback.</div>
+      <div class="feature-why">✔ Instant rescue transmission with zero delay.</div>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-name">📢 5. Citizen Hazard Reporting</div>
+      <div class="feature-desc">Allows on-ground citizens to report local hazards (fallen trees, waterlogging) with geo-tagging to alert the community.</div>
+      <div class="feature-why">✔ Crowdsources real-time crisis data.</div>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-name">🏥 6. Shelters &amp; Hospitals Finder</div>
+      <div class="feature-desc">Queries and ranks the nearest operational relief shelters, government camps, and emergency trauma centers with 1-touch dial.</div>
+      <div class="feature-why">✔ Direct access to safe havens in emergencies.</div>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-name">🎒 7. 100% Offline Survival Guides</div>
+      <div class="feature-desc">Step-by-step emergency manuals (earthquake, flood, cyclone protocols) and an interactive survival checklist saved locally.</div>
+      <div class="feature-why">✔ Accessible with zero internet or tower signal.</div>
+    </div>
+
+    <div class="feature-card">
+      <div class="feature-name">🌐 8. Bilingual Support (EN &amp; HI)</div>
+      <div class="feature-desc">Instant toggle between English and Hindi, ensuring critical instructions and warnings reach everyone during emergencies.</div>
+      <div class="feature-why">✔ Inclusive crisis communication.</div>
+    </div>
+  </div>
+
+  <div class="section-title">💻 Technology Stack (Quick Reference)</div>
+  <table class="tech-table">
+    <tr>
+      <th>Layer</th>
+      <th>Technologies Used</th>
+      <th>Key Academic Point</th>
+    </tr>
+    <tr>
+      <td><strong>Frontend</strong></td>
+      <td>HTML5, CSS3 Keyframe Animations, Vanilla ES6+, Leaflet 1.9.4</td>
+      <td>Lightweight, zero framework overhead, fast rendering on low-end phones.</td>
+    </tr>
+    <tr>
+      <td><strong>Backend &amp; Real-time</strong></td>
+      <td>Node.js, Express, Socket.IO</td>
+      <td>Sub-second two-way event push for live hazard and SOS notifications.</td>
+    </tr>
+    <tr>
+      <td><strong>Database</strong></td>
+      <td>SQLite3 + In-Memory Fallback</td>
+      <td>Embedded, zero maintenance, highly resilient against database drops.</td>
+    </tr>
+    <tr>
+      <td><strong>Mobile Architecture</strong></td>
+      <td>Capacitor 8.0, Android SDK 35, PWA Service Worker (v5.0)</td>
+      <td>Lightweight ~4.6 MB APK with full offline functionality.</td>
+    </tr>
+  </table>
+
+  <div class="section-title">🎓 Top 4 Professor Questions &amp; Direct Answers</div>
+  <div class="qa-section">
+    <div class="qa-card">
+      <div class="qa-q">Q1: "How is this different from Google Maps or Apple Maps?"</div>
+      <div class="qa-a"><strong>Answer:</strong> "Google Maps optimizes only for traffic congestion and travel time. TripSafe actively computes danger buffer zones around floods, fires, and landslides to steer users away from life-threatening hazards, while providing offline survival tools and emergency SOS beacons."</div>
+    </div>
+
+    <div class="qa-card">
+      <div class="qa-q">Q2: "What happens if cellular towers and internet go down during a disaster?"</div>
+      <div class="qa-a"><strong>Answer:</strong> "TripSafe is built with an offline-first architecture. All survival protocols, shelter directories, and emergency contacts are cached locally using Service Workers and local storage, and the SOS beacon falls back directly to device SMS protocols."</div>
+    </div>
+
+    <div class="qa-card">
+      <div class="qa-q">Q3: "Why did you build it as a hybrid app instead of native Java/Kotlin?"</div>
+      <div class="qa-a"><strong>Answer:</strong> "A hybrid Capacitor architecture delivers a single universal codebase that functions as both a web PWA and a native Android APK (~4.6 MB). It allows rapid disaster updates without requiring users to download massive app updates over weak networks."</div>
+    </div>
+
+    <div class="qa-card">
+      <div class="qa-q">Q4: "What is the future scope of this system?"</div>
+      <div class="qa-a"><strong>Answer:</strong> "We plan to integrate off-grid LoRa mesh networking for communication without cellular towers, AI computer-vision for verifying user hazard photos, and integration with the NDMA/CAP official government warning feed."</div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>TripSafe &copy; 2026 &mdash; Academic Project Quick Reference Guide</span>
+    <span>Ready for Project Reviews, Lab Vivas &amp; Final Presentations</span>
+  </div>
+
+</body>
+</html>

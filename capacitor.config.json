@@ -1,0 +1,9 @@
+{
+  "appId": "com.tripsafe.emergency.hub",
+  "appName": "Trip Safe",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}

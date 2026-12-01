@@ -1,0 +1,26 @@
+{
+  "name": "tripsafe-backend",
+  "version": "1.0.0",
+  "description": "Offline-capable backend for TripSafe disaster management application running on Android localhost (Termux) and Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node -e \"console.log('Backend OK')\""
+  },
+  "keywords": [
+    "disaster-management",
+    "offline-first",
+    "termux",
+    "android",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1"
+  }
+}

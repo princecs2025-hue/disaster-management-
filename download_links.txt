@@ -1,0 +1,23 @@
+===============================================================
+📱 TRIPSAFE ANDROID APP - DIRECT CLOUDFLARE CDN & LOCAL DOWNLOAD
+===============================================================
+
+⭐ 1. ACTIVE DIRECT 1-TAP APK DOWNLOAD LINK (WORKS ON 4G/5G/WI-FI ANYWHERE):
+   ------------------------------------------------------------
+   👉 Direct APK One-Tap Download:
+      https://magnificent-kai-slide-northeast.trycloudflare.com/tripsafe.apk
+
+   👉 Web Download Page:
+      https://gofile.io/d/FwVLUI3A
+
+2. ULTRA-FAST LOCAL WI-FI / HOTSPOT LINKS (When on same network):
+   ------------------------------------------------------------
+   👉 Direct APK Download:             http://10.237.225.242:3000/tripsafe.apk
+   👉 Download Portal (with guides):   http://10.237.225.242:3000/download.html
+   👉 Web App:                         http://10.237.225.242:3000/
+
+3. QR CODE FILES GENERATED:
+   ------------------------------------------------------------
+   - qr_permanent_direct.png  (Direct 1-tap APK download on phone)
+   - qr_download.png          (Web download page)
+===============================================================

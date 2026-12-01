@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- Background Command Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b17"/>
+      <stop offset="40%" stop-color="#0a1426"/>
+      <stop offset="80%" stop-color="#0f1f38"/>
+      <stop offset="100%" stop-color="#060c18"/>
+    </linearGradient>
+
+    <!-- Radar Beacon Glows -->
+    <radialGradient id="radarSweepGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="hazardRedGlow" cx="85%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#dc2626" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#b91c1c" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="shelterGreenGlow" cx="15%" cy="75%" r="40%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.25"/>
+      <stop offset="60%" stop-color="#059669" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#047857" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- High-Tech Tech Grid Pattern -->
+    <pattern id="telemetryGrid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#38bdf8" stroke-width="0.8" stroke-opacity="0.14"/>
+      <circle cx="60" cy="0" r="1.5" fill="#38bdf8" fill-opacity="0.4"/>
+      <circle cx="0" cy="60" r="1.5" fill="#38bdf8" fill-opacity="0.4"/>
+    </pattern>
+
+    <!-- Sub-grid micro dots -->
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#bae6fd" fill-opacity="0.1"/>
+    </pattern>
+
+    <!-- Hexagon Honeycomb Pattern -->
+    <pattern id="hexGrid" width="56" height="97" patternUnits="userSpaceOnUse" patternTransform="scale(1.2)">
+      <path d="M28,0 L56,16.2 L56,48.5 L28,64.7 L0,48.5 L0,16.2 Z M28,97 L56,80.8 L56,48.5 L28,64.7 L0,48.5 L0,80.8 Z" fill="none" stroke="#0ea5e9" stroke-width="0.8" stroke-opacity="0.09"/>
+    </pattern>
+  </defs>
+
+  <!-- 1. Deep Space Base Layer -->
+  <rect width="1920" height="1080" fill="url(#bgGrad)"/>
+
+  <!-- 2. Ambient Disaster Beacon Radiance -->
+  <rect width="1920" height="1080" fill="url(#hazardRedGlow)"/>
+  <rect width="1920" height="1080" fill="url(#shelterGreenGlow)"/>
+
+  <!-- 3. Telemetry & Hexagonal Grids -->
+  <rect width="1920" height="1080" fill="url(#dotGrid)"/>
+  <rect width="1920" height="1080" fill="url(#telemetryGrid)"/>
+  <rect width="1920" height="1080" fill="url(#hexGrid)"/>
+
+  <!-- 4. Global Disaster Map Topographic Elevation Waves -->
+  <g fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1.8">
+    <path d="M-100,180 C320,60 620,320 1000,190 C1380,60 1680,260 2100,150"/>
+    <path d="M-100,260 C340,140 640,400 1020,270 C1400,140 1700,340 2100,230"/>
+    <path d="M-100,340 C360,220 660,480 1040,350 C1420,220 1720,420 2100,310"/>
+    <path d="M-100,420 C380,300 680,560 1060,430 C1440,300 1740,500 2100,390"/>
+    <path d="M-100,500 C400,380 700,640 1080,510 C1460,380 1760,580 2100,470"/>
+
+    <path d="M-100,680 C380,560 680,820 1080,690 C1480,560 1780,760 2100,650" stroke="#06b6d4" stroke-opacity="0.16"/>
+    <path d="M-100,760 C400,640 700,900 1100,770 C1500,640 1800,840 2100,730" stroke="#06b6d4" stroke-opacity="0.16"/>
+    <path d="M-100,840 C420,720 720,980 1120,850 C1520,720 1820,920 2100,810" stroke="#06b6d4" stroke-opacity="0.16"/>
+    <path d="M-100,920 C440,800 740,1060 1140,930 C1540,800 1840,1000 2100,890" stroke="#06b6d4" stroke-opacity="0.16"/>
+  </g>
+
+  <!-- 5. Primary Emergency Radar Sweeper Center-Right -->
+  <g transform="translate(1420, 480)">
+    <!-- Radar Ambient Ring Glow -->
+    <circle cx="0" cy="0" r="320" fill="url(#radarSweepGlow)"/>
+    <!-- Concentric Target Range Rings -->
+    <circle cx="0" cy="0" r="90" fill="none" stroke="#06b6d4" stroke-width="1.2" stroke-opacity="0.35"/>
+    <circle cx="0" cy="0" r="180" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-opacity="0.3" stroke-dasharray="8 6"/>
+    <circle cx="0" cy="0" r="270" fill="none" stroke="#06b6d4" stroke-width="1.2" stroke-opacity="0.25"/>
+    <circle cx="0" cy="0" r="360" fill="none" stroke="#06b6d4" stroke-width="2" stroke-opacity="0.35"/>
+    <!-- Crosshairs & Degree Ticks -->
+    <line x1="-390" y1="0" x2="390" y2="0" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"/>
+    <line x1="0" y1="-390" x2="0" y2="390" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.3"/>
+    <line x1="-275" y1="-275" x2="275" y2="275" stroke="#38bdf8" stroke-width="0.8" stroke-opacity="0.2" stroke-dasharray="4 6"/>
+    <line x1="-275" y1="275" x2="275" y2="-275" stroke="#38bdf8" stroke-width="0.8" stroke-opacity="0.2" stroke-dasharray="4 6"/>
+    
+    <!-- Rotating Sweep Sector Wedge -->
+    <path d="M0,0 L240,-140 A280,280 0 0,1 280,0 Z" fill="#06b6d4" fill-opacity="0.12"/>
+    <line x1="0" y1="0" x2="280" y2="0" stroke="#22d3ee" stroke-width="2" stroke-opacity="0.6"/>
+
+    <!-- Pinned Telemetry Targets -->
+    <circle cx="120" cy="-75" r="5" fill="#ef4444"/>
+    <circle cx="120" cy="-75" r="14" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-opacity="0.6"/>
+    <text x="135" y="-70" fill="#fca5a5" font-family="monospace" font-size="11" font-weight="bold">HAZARD-01 [SOS]</text>
+
+    <circle cx="-140" cy="110" r="5" fill="#10b981"/>
+    <circle cx="-140" cy="110" r="12" fill="none" stroke="#10b981" stroke-width="1.5" stroke-opacity="0.6"/>
+    <text x="-240" y="115" fill="#6ee7b7" font-family="monospace" font-size="11" font-weight="bold">SHELTER-NORTH</text>
+
+    <circle cx="70" cy="160" r="4" fill="#38bdf8"/>
+    <text x="82" y="165" fill="#bae6fd" font-family="monospace" font-size="10">GPS RELAY-04</text>
+  </g>
+
+  <!-- 6. Secondary Emergency Beacon Center-Left (Mobile Phone Focus Area) -->
+  <g transform="translate(320, 360)">
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#ef4444" stroke-width="1.2" stroke-opacity="0.35"/>
+    <circle cx="0" cy="0" r="130" fill="none" stroke="#ef4444" stroke-width="1.2" stroke-opacity="0.25" stroke-dasharray="6 6"/>
+    <circle cx="0" cy="0" r="200" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-opacity="0.2"/>
+    <line x1="-220" y1="0" x2="220" y2="0" stroke="#f87171" stroke-width="1" stroke-opacity="0.2"/>
+    <line x1="0" y1="-220" x2="0" y2="220" stroke="#f87171" stroke-width="1" stroke-opacity="0.2"/>
+
+    <circle cx="0" cy="0" r="6" fill="#ef4444"/>
+    <circle cx="0" cy="0" r="16" fill="none" stroke="#ef4444" stroke-width="2" stroke-opacity="0.7"/>
+    <text x="22" y="5" fill="#fca5a5" font-family="monospace" font-size="12" font-weight="bold">DISASTER RESPONSE HQ</text>
+  </g>
+
+  <!-- 7. Emergency Telemetry HUD Data Blocks (Top Corners & Bottom) -->
+  <g font-family="monospace" font-size="11" fill="#7dd3fc" fill-opacity="0.45">
+    <text x="36" y="50">SYS // TRIPSAFE EMERGENCY NETWORK 2.5</text>
+    <text x="36" y="68">STATUS: LIVE TELEMETRY ACTIVE • DUAL PROTOCOL</text>
+    <text x="36" y="86">LAT: 34.0837° N | LON: 74.7973° E | SATELLITE: LOCKED</text>
+
+    <text x="1560" y="50">SECURE DISASTER LINK: ON</text>
+    <text x="1560" y="68">SSE TELEMETRY: 10.224.100.242:3000</text>
+    <text x="1560" y="86">OFFLINE FALLBACK ENGINE: READY</text>
+  </g>
+
+  <!-- 8. Hazard Border Accents -->
+  <g stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.3">
+    <!-- Top-Left Corner Bracket -->
+    <path d="M20,60 L20,20 L60,20" fill="none"/>
+    <!-- Top-Right Corner Bracket -->
+    <path d="M1900,60 L1900,20 L1860,20" fill="none"/>
+    <!-- Bottom-Left Corner Bracket -->
+    <path d="M20,1020 L20,1060 L60,1060" fill="none"/>
+    <!-- Bottom-Right Corner Bracket -->
+    <path d="M1900,1020 L1900,1060 L1860,1060" fill="none"/>
+  </g>
+</svg>

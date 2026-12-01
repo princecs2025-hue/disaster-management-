@@ -1,0 +1,483 @@
+/* =====================================================================
+   TripSafe / DisasterGuard Modern Transitions & Animations Stylesheet
+   Buttery smooth interactions • Micro-spring physics • Mobile-ready
+   ===================================================================== */
+
+/* --- 1. Global Setup, Dedicated Background Image & Smooth Scrolling --- */
+html {
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+body {
+  overflow-x: hidden !important;
+  max-width: 100vw !important;
+  width: 100% !important;
+  min-height: 100vh !important;
+  position: relative;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+  background-color: transparent !important;
+  color: #0f172a;
+}
+
+/* Dedicated Hardware-Accelerated Background Layer (Rock solid on all Mobile WebViews & iOS) */
+#appGlobalBackground {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: -10 !important;
+  background-color: #060b17 !important;
+  background-image: url('../img/disaster_bg.svg') !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  pointer-events: none !important;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Make main containers transparent so background image shines through */
+#appContainer, #mainDashboardView {
+  background: transparent !important;
+}
+
+/* --- 2. Custom Scrollbar --- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4);
+}
+::-webkit-scrollbar-thumb {
+  background: #38bdf8;
+  border-radius: 9999px;
+  transition: background 0.2s ease;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0284c7;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* --- 3. Hardware-Accelerated Smooth Tab Entrance Animation --- */
+.tab-entrance-active,
+.dashboard-tab:not(.hidden) {
+  animation: tabEntranceMobile 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) forwards !important;
+  -webkit-animation: tabEntranceMobile 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) forwards !important;
+  will-change: transform, opacity;
+  transform-origin: center top;
+}
+
+@keyframes tabEntranceMobile {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@-webkit-keyframes tabEntranceMobile {
+  0% {
+    opacity: 0;
+    -webkit-transform: translateY(18px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    -webkit-transform: translateY(0) scale(1);
+  }
+}
+
+/* --- 4. Micro-Interactions for Buttons & Interactive Links --- */
+button, 
+.tab-btn, 
+.emergency-call-card,
+a.bg-gradient-to-r,
+a.rounded-xl,
+a.rounded-2xl {
+  transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1), 
+              box-shadow 0.22s ease, 
+              background-color 0.2s ease, 
+              color 0.2s ease, 
+              opacity 0.2s ease,
+              border-color 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Tab button styling with hover lift & active touch feedback */
+.tab-btn {
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  position: relative;
+  user-select: none;
+  will-change: transform, box-shadow;
+}
+
+.tab-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px -4px rgba(0, 0, 0, 0.15);
+}
+
+.tab-btn:active,
+button:active,
+.emergency-call-card:active,
+#btnLoginSubmit:active,
+#btnEmergencyBypass:active {
+  transform: scale(0.94) translateY(0) !important;
+  transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+}
+
+.tab-btn.scale-105 {
+  transform: scale(1.03) !important;
+  box-shadow: 0 10px 22px -4px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* --- 5. Emergency 1-Tap Call Cards --- */
+.emergency-call-card {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), 
+              box-shadow 0.25s ease !important;
+  will-change: transform, box-shadow;
+}
+
+.emergency-call-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 14px 28px -6px rgba(220, 38, 38, 0.35);
+}
+
+/* --- 6. Hero Emergency SOS Button Pulse & Glow --- */
+#btnTriggerSOS {
+  animation: sosPulseBreath 2.2s infinite ease-in-out;
+  -webkit-animation: sosPulseBreath 2.2s infinite ease-in-out;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), 
+              box-shadow 0.25s ease, 
+              filter 0.25s ease !important;
+  will-change: transform, box-shadow;
+}
+
+#btnTriggerSOS:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 45px -5px rgba(239, 68, 68, 0.8), 0 0 35px 8px rgba(239, 68, 68, 0.7);
+  filter: brightness(1.05);
+}
+
+#btnTriggerSOS:active {
+  transform: scale(0.92) !important;
+  filter: brightness(0.95);
+}
+
+@keyframes sosPulseBreath {
+  0%, 100% {
+    box-shadow: 0 12px 28px -5px rgba(239, 68, 68, 0.5), 0 0 0 0 rgba(239, 68, 68, 0.45);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 22px 50px -5px rgba(239, 68, 68, 0.85), 0 0 35px 12px rgba(239, 68, 68, 0.55);
+    transform: scale(1.03);
+  }
+}
+
+@-webkit-keyframes sosPulseBreath {
+  0%, 100% {
+    box-shadow: 0 12px 28px -5px rgba(239, 68, 68, 0.5), 0 0 0 0 rgba(239, 68, 68, 0.45);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 22px 50px -5px rgba(239, 68, 68, 0.85), 0 0 35px 12px rgba(239, 68, 68, 0.55);
+    transform: scale(1.03);
+  }
+}
+
+/* --- 7. Modal Windows & Popups Smooth Spring Animations --- */
+.fixed.inset-0:not(.hidden) {
+  animation: modalBackdropIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  -webkit-animation: modalBackdropIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.fixed.inset-0:not(.hidden) > div {
+  animation: modalContentSpring 0.32s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  -webkit-animation: modalContentSpring 0.32s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  will-change: transform, opacity;
+}
+
+@keyframes modalBackdropIn {
+  from {
+    opacity: 0;
+    backdrop-filter: blur(0px);
+    -webkit-backdrop-filter: blur(0px);
+  }
+  to {
+    opacity: 1;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+}
+
+@-webkit-keyframes modalBackdropIn {
+  from {
+    opacity: 0;
+    -webkit-backdrop-filter: blur(0px);
+  }
+  to {
+    opacity: 1;
+    -webkit-backdrop-filter: blur(8px);
+  }
+}
+
+@keyframes modalContentSpring {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translate3d(0, 16px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+@-webkit-keyframes modalContentSpring {
+  0% {
+    opacity: 0;
+    -webkit-transform: scale(0.92) translate3d(0, 16px, 0);
+  }
+  100% {
+    opacity: 1;
+    -webkit-transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+/* --- 8. CPR 110 BPM Heartbeat Shockwave Animation --- */
+@keyframes cprBeating {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.8), 0 0 0 0 rgba(16, 185, 129, 0.4);
+  }
+  45% {
+    transform: scale(1.18);
+    box-shadow: 0 0 40px 15px rgba(16, 185, 129, 0.9), 0 0 80px 28px rgba(16, 185, 129, 0.4);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.8), 0 0 0 0 rgba(16, 185, 129, 0.4);
+  }
+}
+
+.cpr-pulse-active {
+  animation: cprBeating 0.545s infinite ease-in-out !important;
+  -webkit-animation: cprBeating 0.545s infinite ease-in-out !important;
+}
+
+/* --- 9. Draggable Floating Corner Navigation Widget --- */
+#cornerNavWidget {
+  box-shadow: 0 12px 30px -4px rgba(6, 182, 212, 0.65), 0 4px 15px rgba(0, 0, 0, 0.45) !important;
+  touch-action: none !important;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  z-index: 9999 !important;
+  cursor: grab;
+  animation: widgetSubtleFloat 4s ease-in-out infinite alternate;
+}
+
+#cornerNavWidget:active {
+  cursor: grabbing;
+}
+
+@keyframes widgetSubtleFloat {
+  0% { transform: translateY(0px); }
+  100% { transform: translateY(-4px); }
+}
+
+#btnCornerPrev, #btnCornerNext {
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s ease;
+  touch-action: manipulation;
+}
+#btnCornerPrev:active, #btnCornerNext:active {
+  transform: scale(0.86) !important;
+}
+
+/* --- 10. AI Voice Assistant Floating Button & Hologram Glow --- */
+#btnAiVoice {
+  box-shadow: 0 12px 35px -5px rgba(6, 182, 212, 0.7), 0 0 25px 4px rgba(6, 182, 212, 0.45) !important;
+  animation: aiButtonFloat 3s ease-in-out infinite alternate !important;
+  -webkit-animation: aiButtonFloat 3s ease-in-out infinite alternate !important;
+  z-index: 999 !important;
+}
+
+@keyframes aiButtonFloat {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-7px) rotate(1deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@-webkit-keyframes aiButtonFloat {
+  0% { -webkit-transform: translateY(0px) rotate(0deg); }
+  50% { -webkit-transform: translateY(-7px) rotate(1deg); }
+  100% { -webkit-transform: translateY(0px) rotate(0deg); }
+}
+
+.ai-logo-glow {
+  filter: drop-shadow(0 0 18px rgba(6, 182, 212, 0.75));
+  animation: aiFloat 2.8s ease-in-out infinite alternate;
+}
+
+@keyframes aiFloat {
+  0% { transform: translateY(0px) scale(1); }
+  100% { transform: translateY(-5px) scale(1.04); }
+}
+
+/* Mic pulse waves when AI is listening */
+#aiListeningPulse:not(.hidden) {
+  animation: micSonarWave 1.4s infinite ease-out;
+  -webkit-animation: micSonarWave 1.4s infinite ease-out;
+}
+
+@keyframes micSonarWave {
+  0% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+/* --- 11. Dashboard Card Glassmorphism & Elevation --- */
+.dashboard-tab .bg-white.rounded-3xl,
+.dashboard-tab .bg-white.rounded-2xl,
+#dangerousPlacesList > div,
+#firstAidGuidesGrid > div,
+#sheltersGrid > div,
+#inventoryItemsGrid > div {
+  background: rgba(255, 255, 255, 0.88) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.6) !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.12), 0 8px 10px -6px rgba(0, 0, 0, 0.08) !important;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), 
+              box-shadow 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.25s ease !important;
+}
+
+.dashboard-tab .bg-white.rounded-3xl:hover,
+.dashboard-tab .bg-white.rounded-2xl:hover,
+#dangerousPlacesList > div:hover,
+#firstAidGuidesGrid > div:hover,
+#sheltersGrid > div:hover,
+#inventoryItemsGrid > div:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 32px -8px rgba(0, 0, 0, 0.18) !important;
+}
+
+/* --- 12. Accordion Smooth Details & Summary Animation --- */
+details {
+  transition: all 0.25s ease;
+}
+details > summary {
+  list-style: none;
+  transition: background-color 0.2s ease;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] summary ~ * {
+  animation: accordionSlideDown 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  -webkit-animation: accordionSlideDown 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes accordionSlideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- 13. Top Danger Alert Banner Entrance --- */
+#topDangerAlertBanner {
+  animation: bannerSlideDown 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  -webkit-animation: bannerSlideDown 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes bannerSlideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* --- 14. Status Filter Active Glow --- */
+.sos-filter-btn.active, 
+.danger-filter-btn.active {
+  box-shadow: 0 4px 16px 0 rgba(239, 68, 68, 0.45);
+  transform: scale(1.03);
+}
+
+/* --- 15. Toast Notifications Slide-in --- */
+.app-toast-enter {
+  animation: toastSlideUp 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  -webkit-animation: toastSlideUp 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+@keyframes toastSlideUp {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 25px) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+/* --- 16. Leaflet Map Overlay & Anti-Jank --- */
+.leaflet-container {
+  background-color: #0f172a !important;
+  font-family: inherit;
+  width: 100% !important;
+  touch-action: pan-x pan-y !important;
+}
+.leaflet-tile {
+  filter: brightness(0.92) contrast(1.08);
+}
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+  border: 1px solid #bae6fd;
+  border-radius: 1rem !important;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.25) !important;
+  animation: modalContentSpring 0.25s ease-out forwards;
+}
+
+/* --- 17. Form Inputs Focus Glow --- */
+input:focus, select:focus, textarea:focus {
+  transition: all 0.2s ease;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.25) !important;
+}

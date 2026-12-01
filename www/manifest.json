@@ -1,0 +1,43 @@
+{
+  "short_name": "Trip Safe",
+  "name": "Trip Safe - Travel & Emergency Hub",
+  "id": "com.tripsafe.emergency.hub",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3655/3655584.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3655/3655584.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "scope": "./",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "display": "standalone",
+  "orientation": "any",
+  "description": "Offline-capable dual portal disaster management system for citizens, travelers, and rescue teams.",
+  "categories": ["utilities", "medical", "travel", "productivity"],
+  "shortcuts": [
+    {
+      "name": "Emergency SOS",
+      "short_name": "SOS",
+      "description": "Direct Panic SOS Dispatcher",
+      "url": "./index.html?tab=citizen-sos",
+      "icons": [{ "src": "https://cdn-icons-png.flaticon.com/512/3655/3655584.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "First Aid & CPR",
+      "short_name": "FirstAid",
+      "description": "100-120 BPM CPR Metronome",
+      "url": "./index.html?tab=firstaid",
+      "icons": [{ "src": "https://cdn-icons-png.flaticon.com/512/3655/3655584.png", "sizes": "192x192" }]
+    }
+  ]
+}
